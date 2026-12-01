@@ -26,17 +26,6 @@ public class InventoryUI : MonoBehaviour
 
     private void PlayerInventory_OnCurrentKeyModification(object sender, System.EventArgs e){
         string actualKey = PlayerInventory.Instance.GetCurrentKey().ToString();
-        // inventoryText.text = actualKey switch
-        // {
-        //     "UnoCuatro" => "1-4",
-        //     "DosCinco" => "2-5",
-        //     "DosSeis" => "2-6",
-        //     "Principals" => "Principals",
-        //     "Library" => "Library",
-        //     "Outside" => "Outside",
-        //     _ => "" + actualKey,
-        // };
-
         switch(actualKey){
             case "UnoCuatro":
                 inventoryText.text = "1-4";
@@ -72,7 +61,9 @@ public class InventoryUI : MonoBehaviour
 
     private void Start(){
         // LLave inicial
-        inventoryText.text = "" + PlayerInventory.Instance.GetCurrentKey();
+        // inventoryText.text = "Hand";
+        // inventoryImage.sprite = Hand;
+        
         // Evento modificacion del la llave actual
         PlayerInventory.Instance.OnCurrentKeyModification += PlayerInventory_OnCurrentKeyModification;
     }
