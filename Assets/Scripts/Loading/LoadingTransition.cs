@@ -4,7 +4,7 @@ using System.Collections;
 
 public class LoadingTransition : MonoBehaviour
 {
-    [SerializeField] private int sceneIndex = 2;
+    [SerializeField] private int sceneIndex = 3;
 
     private void Start()
     {

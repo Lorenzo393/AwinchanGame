@@ -38,6 +38,6 @@ public class DeathAnimation : MonoBehaviour
         GameInput.Instance.EnableCameraInput();
         GameInput.Instance.EnablePlayerInput();
         CursorLock.Instance.EnableCursor();
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene(4);
     }
 }

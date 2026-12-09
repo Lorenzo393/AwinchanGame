@@ -40,10 +40,8 @@ public class EnterGameAnimation : MonoBehaviour
         yield return new WaitForSecondsRealtime(1.0f);
 
         // Carga escena nueva
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(2);
 
         yield return null;
     }
-
-    
 }

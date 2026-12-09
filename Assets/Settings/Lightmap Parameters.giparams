@@ -9,7 +9,7 @@ LightmapParameters:
   m_Name: Lightmap Parameters
   serializedVersion: 4
   resolution: 1
-  clusterResolution: 0.5
+  clusterResolution: 0.4
   irradianceBudget: 128
   irradianceQuality: 8192
   backFaceTolerance: 0.9
